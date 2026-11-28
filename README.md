@@ -2,7 +2,7 @@
 
 CS undergrad at MAIT Delhi. Full-stack dev, exploring GenAI.
 
-Portfolio: [portfolio-opal-eta-kol5vgi3xx.vercel.app](https://portfolio-opal-eta-kol5vgi3xx.vercel.app)
+Portfolio: [portfolio-opal-eta-kol5vgi3xx.vercel.app](p-henna-theta.vercel.app)
 
 ## Currently
 
