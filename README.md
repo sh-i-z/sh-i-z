@@ -1,47 +1,18 @@
-# ▶ PLAYER ONE: SHRUTI
+# Shruti
 
-> CS undergrad @ MAIT Delhi. Full-stack dev. Currently stuck in the DSA dungeon, and winning.
+CS undergrad at MAIT Delhi. Full-stack dev, exploring GenAI.
 
-```text
-┌──────────────────────────────────────────────┐
-│  CLASS    : Full-Stack Dev · GenAI           │
-│  BASE     : Delhi, IN                        │
-│  STATUS   : ● ONLINE · open to collab        │
-└──────────────────────────────────────────────┘
-```
+Portfolio: [portfolio-opal-eta-kol5vgi3xx.vercel.app](https://portfolio-opal-eta-kol5vgi3xx.vercel.app)
 
-## ⚔ Stats
+## Currently
 
-```text
-FRONTEND   ████████░░  
-BACKEND    ███████░░░  
-GEN AI     ███████░░░  
-DSA        █████░░░░░  ← grinding daily
-OPEN SRC   ████░░░░░░  ← leveling up
-```
+- Working through DSA
+- Building more MERN and GenAI projects
 
-## 🎯 Active quests
+## Tech
 
-| Quest | Status |
-|---|---|
-| Conquer DSA | `IN PROGRESS` |
-| Contribute to [open-source-radar](https://github.com/TanbirRamim/open-source-radar) | `PR SUBMITTED` |
-| Ship more MERN + GenAI builds | `ONGOING` |
+JavaScript, Python, Java, React, Node, Express, MongoDB, PostgreSQL, LangGraph, Git
 
-## 🎒 Inventory
+## Collaboration
 
-`JavaScript` `Python` `Java` `React` `Node` `Express` `MongoDB` `LangGraph` `Git` 
-
-## 🏆 Achievements
-
-- IBM Data Science certified
-- AWS Machine Learning certified
-- Infosys Springboard Pragati Cohort-5 completed
-
-## 🤝 Co-op mode: ON
-
-Open to collaborate on open source, web, and AI projects. Building something and need another player? Send an invite.
-
-```text
-[ portfolio-opal-eta-kol5vgi3xx.vercel.app ] [ alewashruti@gmail.com ]
-```
+Open to collaborating on web and AI projects.
