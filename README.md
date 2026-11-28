@@ -1,6 +1,6 @@
 # Hi, I'm Shruti
 
-I'm a CS student at MAIT, Delhi. I mostly build web apps with React, Node and MongoDB, and lately I've been playing around with GenAI to see how it actually fits into a real project. Alongside that, I'm working on my DSA.
+I'm a CS student at MAIT, Delhi. 
 
 Portfolio: [p-henna-theta.vercel.app](https://p-henna-theta.vercel.app/)
 
